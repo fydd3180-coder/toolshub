@@ -53,3 +53,12 @@
 .whatsapp-contact:hover{background:#123b2a;border-color:#25d366;transform:translateY(-2px)}
 .telegram-contact:hover{background:#123247;border-color:#2aabee;transform:translateY(-2px)}
 .social-contact:focus-visible{outline:2px solid #bba7ff;outline-offset:3px}
+
+/* Always-visible quick contact buttons */
+.contact-float{position:fixed;right:20px;bottom:22px;z-index:30;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.contact-float-btn{display:flex;align-items:center;gap:9px;padding:11px 15px;border-radius:999px;color:#fff;font-size:13px;font-weight:800;box-shadow:0 7px 22px #0007;border:1px solid #ffffff35;transition:transform .2s ease,filter .2s ease}
+.contact-float-btn svg{width:20px;height:20px;fill:currentColor}
+.wa-float{background:#168b50}.tg-float{background:#168fc5}
+.contact-float-btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.contact-float-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:520px){.contact-float{right:12px;bottom:14px}.contact-float-btn{padding:10px 12px;font-size:12px}.contact-float-btn svg{width:18px;height:18px}}
