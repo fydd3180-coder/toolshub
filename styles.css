@@ -62,3 +62,7 @@
 .contact-float-btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
 .contact-float-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:520px){.contact-float{right:12px;bottom:14px}.contact-float-btn{padding:10px 12px;font-size:12px}.contact-float-btn svg{width:18px;height:18px}}
+
+/* Telegram order button directly below WhatsApp */
+.checkout-submit.telegram-buy{margin-top:12px;background:linear-gradient(135deg,#2aabee 0%,#168fc5 100%);color:#fff;box-shadow:0 7px 18px rgba(42,171,238,.20)}
+.checkout-submit.telegram-buy:hover{background:linear-gradient(135deg,#55c5f5 0%,#168fc5 100%);color:#071a27;border-color:#8bdcff;box-shadow:0 12px 26px rgba(42,171,238,.28)}
