@@ -66,3 +66,11 @@
 /* Telegram order button directly below WhatsApp */
 .checkout-submit.telegram-buy{margin-top:12px;background:linear-gradient(135deg,#2aabee 0%,#168fc5 100%);color:#fff;box-shadow:0 7px 18px rgba(42,171,238,.20)}
 .checkout-submit.telegram-buy:hover{background:linear-gradient(135deg,#55c5f5 0%,#168fc5 100%);color:#071a27;border-color:#8bdcff;box-shadow:0 12px 26px rgba(42,171,238,.28)}
+
+
+/* Brand colours and compact icons for the product order buttons */
+#whatsapp-buy{background:#25D366;color:#fff;border-color:#25D366;box-shadow:0 7px 18px rgba(37,211,102,.22)}
+#whatsapp-buy:hover{background:#1ebe5d;color:#fff;border-color:#1ebe5d;box-shadow:0 12px 26px rgba(37,211,102,.30)}
+#telegram-buy{background:#2AABEE;color:#fff;border-color:#2AABEE;box-shadow:0 7px 18px rgba(42,171,238,.22)}
+#telegram-buy:hover{background:#168fc5;color:#fff;border-color:#168fc5;box-shadow:0 12px 26px rgba(42,171,238,.30)}
+.order-button-icon{width:19px;height:19px;flex:0 0 19px;fill:currentColor}
