@@ -11,7 +11,7 @@ orderForm.addEventListener("submit",e=>{
  if(!p){alert("Please select a valid product first.");return;}
  const name=document.querySelector("#customer-name").value.trim();
  const email=document.querySelector("#customer-email").value.trim();
- const method=document.querySelector('input[name="payment-method"]:checked')?.value||"Please advise";
+ const method=document.querySelector("#payment-method").value||"Please advise";
  const shownPrice=p[3]===null?"Check official pricing":"$"+p[3].toFixed(2)+" / month (informational guide)";
  const message=[
  "Hello ToolsHome, I want to place an order.",
