@@ -1,4 +1,4 @@
-# ToolsHub static storefront
+# ToolsHome static storefront
 
 A dependency-free responsive storefront starter.
 
