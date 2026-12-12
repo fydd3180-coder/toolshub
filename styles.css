@@ -44,3 +44,12 @@
  .open-tool,.checkout-submit{transition:none}
  .open-tool:hover,.checkout-submit:hover{transform:none}
 }
+
+/* Compact WhatsApp and Telegram footer contacts */
+.social-contacts{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 22px}
+.social-contact{display:inline-flex;align-items:center;gap:7px;padding:7px 11px;border:1px solid #ffffff20;border-radius:999px;background:#151d32;color:#dce1ef;font-size:12px;font-weight:700;transition:background .2s ease,transform .2s ease,border-color .2s ease}
+.social-contact svg{width:16px;height:16px;fill:currentColor}
+.whatsapp-contact svg{color:#25d366}.telegram-contact svg{color:#2aabee}
+.whatsapp-contact:hover{background:#123b2a;border-color:#25d366;transform:translateY(-2px)}
+.telegram-contact:hover{background:#123247;border-color:#2aabee;transform:translateY(-2px)}
+.social-contact:focus-visible{outline:2px solid #bba7ff;outline-offset:3px}
