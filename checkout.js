@@ -4,4 +4,24 @@ const products=[
 ];
 const id=new URLSearchParams(location.search).get("product"),p=products.find(x=>x[0]===id),el=document.querySelector("#checkout-product");
 if(!p){el.innerHTML='<p>No valid tool was selected. <a href="/">Return to the directory</a>.</p>';}else{const price=p[3]===null?"Check official pricing":"$"+p[3].toFixed(2)+" / month",pkr=p[3]===null?"":" · Rs "+Math.round(p[3]*FX).toLocaleString("en-PK")+" approx";el.innerHTML='<h3>'+p[1]+'</h3><span class="tag">'+p[2]+'</span><div class="checkout-price">'+price+'</div><p class="note">'+p[4]+pkr+'</p><p class="checkout-disclaimer">Displayed amount is the existing informational price guide, not a confirmed ToolsHome selling price or payable invoice.</p>';}
-document.querySelector("#year").textContent=new Date().getFullYear();document.querySelector("#order-form").addEventListener("submit",e=>e.preventDefault());
+document.querySelector("#year").textContent=new Date().getFullYear();
+const orderForm=document.querySelector("#order-form");
+orderForm.addEventListener("submit",e=>{
+ e.preventDefault();
+ if(!p){alert("Please select a valid product first.");return;}
+ const name=document.querySelector("#customer-name").value.trim();
+ const email=document.querySelector("#customer-email").value.trim();
+ const method=document.querySelector('input[name="payment-method"]:checked')?.value||"Please advise";
+ const shownPrice=p[3]===null?"Check official pricing":"$"+p[3].toFixed(2)+" / month (informational guide)";
+ const message=[
+ "Hello ToolsHome, I want to place an order.",
+ "Product: "+p[1],
+ "Plan: "+p[2],
+ "Displayed price guide: "+shownPrice,
+ "Name: "+name,
+ "Email: "+email,
+ "Preferred payment: "+method,
+ "Please confirm availability, final selling price, payment instructions and delivery."
+ ].join("\\n");
+ window.location.href="https://wa.me/923326717381?text="+encodeURIComponent(message);
+});
