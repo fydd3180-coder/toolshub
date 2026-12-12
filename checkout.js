@@ -22,6 +22,6 @@ orderForm.addEventListener("submit",e=>{
  "Email: "+email,
  "Preferred payment: "+method,
  "Please confirm availability, final selling price, payment instructions and delivery."
- ].join("\\n");
+ ].join("\n");
  window.location.href="https://wa.me/923326717381?text="+encodeURIComponent(message);
 });
